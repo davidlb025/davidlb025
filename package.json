@@ -1,0 +1,13 @@
+{
+  "name": "davidlb025-profile",
+  "private": true,
+  "scripts": {
+    "actualizar": "node scripts/actualizar.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "generate-snake-animation": "3.5.0"
+  }
+}

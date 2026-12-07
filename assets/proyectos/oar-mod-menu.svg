@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="144" viewBox="0 0 840 144" role="img" aria-labelledby="name">
+  <title id="name">OAR Mod Menu</title>
+  <style>
+    .bg{fill:#eff2f8}.fg{fill:#18223a}.muted{fill:#455572}.rule{stroke:#b8c5d6}.accent{color:#315b87}
+    @media(prefers-color-scheme:dark){.bg{fill:#04050a}.fg{fill:#f4f1ea}.muted{fill:#94a1ba}.rule{stroke:#273044}.accent{color:#f5a1a1}}
+    @media(prefers-reduced-motion:no-preference){.glow{animation:appear 1.15s ease-out both}@keyframes appear{from{opacity:.3}to{opacity:1}}}
+  </style>
+  <rect class="bg rule" x=".5" y=".5" width="839" height="143" rx="12"/>
+  <path class="rule" d="M235 20v104M24 46V20h26m740 0h26v26M24 98v26h26m740 0h26V98" fill="none"/>
+  <g class="accent glow" transform="translate(-8 3)" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="136" cy="70" rx="86" ry="38" transform="rotate(-16 136 70)" stroke-width="1" opacity=".25"/>
+    <path d="M99 48 117 32h39l18 16 5 31-23 27h-39L94 79zm17 17 10 4m30-4-10 4m-20 18 10 4 10-4"/><path d="M80 50V25h25m62 0h25v25m-112 41v25h25m62 0h25V91" opacity=".5"/>
+  </g>
+  <text class="fg" x="262" y="71" font-family="Segoe UI,Arial,sans-serif" font-weight="550" font-size="49">OAR Mod Menu</text>
+  <text class="muted" x="265" y="111" font-family="Consolas,monospace" font-size="21" letter-spacing="3">LUA / WINDOWS</text>
+  <path class="accent" d="M771 82l22-22m-18 0h18v18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

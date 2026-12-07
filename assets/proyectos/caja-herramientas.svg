@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="144" viewBox="0 0 840 144" role="img" aria-labelledby="name">
+  <title id="name">Caja de Herramientas</title>
+  <style>
+    .bg{fill:#eff2f8}.fg{fill:#18223a}.muted{fill:#455572}.rule{stroke:#b8c5d6}.accent{color:#315b87}
+    @media(prefers-color-scheme:dark){.bg{fill:#04050a}.fg{fill:#f4f1ea}.muted{fill:#94a1ba}.rule{stroke:#273044}.accent{color:#aeb8fb}}
+    @media(prefers-reduced-motion:no-preference){.glow{animation:appear 1.15s ease-out both}@keyframes appear{from{opacity:.3}to{opacity:1}}}
+  </style>
+  <rect class="bg rule" x=".5" y=".5" width="839" height="143" rx="12"/>
+  <path class="rule" d="M235 20v104M24 46V20h26m740 0h26v26M24 98v26h26m740 0h26V98" fill="none"/>
+  <g class="accent glow" transform="translate(-8 3)" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="136" cy="70" rx="86" ry="38" transform="rotate(-16 136 70)" stroke-width="1" opacity=".25"/>
+    <!-- Escuadra de carpintero, con graduaciones en ambos brazos. -->
+    <path d="m92 69 44 43 44-43-8-8-36 35-36-35z" fill="currentColor" fill-opacity=".25" stroke-width="3.1"/>
+    <path d="m108 81 5-5m4 14 4-4m43-5-5-5m-4 14-4-4" stroke-width="2"/>
+    <!-- Compás abierto, con bisagra circular y puntas afiladas. -->
+    <path d="M131 42 110 86l-4 13 10-10 23-45zm10 0 21 44 4 13-10-10-23-45z" fill="currentColor" stroke="none"/>
+    <path d="M136 22v8" stroke-width="4"/>
+    <circle class="bg" cx="136" cy="39" r="8.5" stroke-width="4"/>
+    <circle cx="136" cy="39" r="1.7" fill="currentColor" stroke="none"/>
+  </g>
+  <text class="fg" x="262" y="71" font-family="Segoe UI,Arial,sans-serif" font-weight="550" font-size="49">Caja de Herramientas</text>
+  <text class="muted" x="265" y="111" font-family="Consolas,monospace" font-size="21" letter-spacing="3">HTML / CSS / JAVASCRIPT</text>
+  <path class="accent" d="M771 82l22-22m-18 0h18v18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

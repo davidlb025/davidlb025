@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="144" viewBox="0 0 840 144" role="img" aria-labelledby="name">
+  <title id="name">DaLogic</title>
+  <style>
+    .bg{fill:#eff2f8}.fg{fill:#18223a}.muted{fill:#455572}.rule{stroke:#b8c5d6}.accent{color:#315b87}
+    @media(prefers-color-scheme:dark){.bg{fill:#04050a}.fg{fill:#f4f1ea}.muted{fill:#94a1ba}.rule{stroke:#273044}.accent{color:#7dd3fc}}
+    @media(prefers-reduced-motion:no-preference){.glow{animation:appear 1.15s ease-out both}@keyframes appear{from{opacity:.3}to{opacity:1}}}
+  </style>
+  <rect class="bg rule" x=".5" y=".5" width="839" height="143" rx="12"/>
+  <path class="rule" d="M235 20v104M24 46V20h26m740 0h26v26M24 98v26h26m740 0h26V98" fill="none"/>
+  <g class="accent glow" transform="translate(-8 3)" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="136" cy="70" rx="86" ry="38" transform="rotate(-16 136 70)" stroke-width="1" opacity=".25"/>
+    <path d="M66 51h42m-42 38h42m0-47h30a28 28 0 0 1 0 56h-30zm58 28h42"/><circle cx="66" cy="51" r="3" fill="currentColor"/><circle cx="66" cy="89" r="3" fill="currentColor"/><circle cx="208" cy="70" r="3" fill="currentColor"/>
+  </g>
+  <text class="fg" x="262" y="71" font-family="Segoe UI,Arial,sans-serif" font-weight="550" font-size="49">DaLogic</text>
+  <text class="muted" x="265" y="111" font-family="Consolas,monospace" font-size="21" letter-spacing="3">PYTHON / PYSIDE6</text>
+  <path class="accent" d="M771 82l22-22m-18 0h18v18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
