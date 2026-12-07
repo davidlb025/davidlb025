@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><b>David López</b> · Open Source Developer.</p>
-<p align="center"><a href="https://davidlb025.github.io/en/"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="31"></a> <a href="https://davidlb025.github.io/en/#contact"><img src="./assets/links/contact.svg" alt="Contact" height="31"></a></p>
+<p align="center"><a href="https://davidlb025.github.io/en/"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="31"></a> <a href="mailto:davidlopezborrego025@gmail.com"><img src="./assets/links/contact.svg" alt="Email David López" height="31"></a></p>
 <p align="center"><a href="README.md"><img src="./assets/links/castellano.svg" alt="Castellano" height="31"></a> <a href="README.ca.md"><img src="./assets/links/catala.svg" alt="Català" height="31"></a> <a href="README.en.md"><img src="./assets/links/english.svg" alt="English" height="31"></a></p>
 
 > **About me.** I like finding out how things work, learning by doing, and sharing what I discover along the way.

@@ -6,7 +6,7 @@
 </p>
 
 <p align="center"><b>David López</b> · Desenvolupador de codi obert.</p>
-<p align="center"><a href="https://davidlb025.github.io/cat/"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="31"></a> <a href="https://davidlb025.github.io/cat/#contact"><img src="./assets/links/contacte.svg" alt="Contacte" height="31"></a></p>
+<p align="center"><a href="https://davidlb025.github.io/cat/"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="31"></a> <a href="mailto:davidlopezborrego025@gmail.com"><img src="./assets/links/contacte.svg" alt="Envia un correu a David López" height="31"></a></p>
 <p align="center"><a href="README.md"><img src="./assets/links/castellano.svg" alt="Castellano" height="31"></a> <a href="README.ca.md"><img src="./assets/links/catala.svg" alt="Català" height="31"></a> <a href="README.en.md"><img src="./assets/links/english.svg" alt="English" height="31"></a></p>
 
 > **Sobre mi.** M’interessa entendre com funcionen les coses, aprendre fent i compartir el que descobreixo pel camí.
